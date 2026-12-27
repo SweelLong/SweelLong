@@ -30,11 +30,6 @@ I’m a builder who gravitates toward small, self-contained tools that solve a v
 - macOS 26
 - Windows 11
 
-📫 How to reach me
-
-- Email: contact@swiro.top
-- Blog: [blog.swiro.top](https://blog.swiro.top)
-
 🧸 Projects & Toys
 
 Most of my side work is experimental, self-contained, and built to be practical rather than polished for show. It usually falls somewhere between reverse engineering, network debugging, desktop and mobile utilities, bots, and lightweight backend systems.
